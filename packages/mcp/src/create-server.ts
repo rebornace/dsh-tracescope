@@ -85,12 +85,12 @@ async function openPanel(): Promise<{ url: string }> {
 export function createTracescopeMcpServer(): McpServer {
   const server = new McpServer({
     name: 'tracescope',
-    version: '0.3.3',
+    version: '0.3.8',
   })
 
   server.tool(
   'tracescope_open_panel',
-  'Open the TraceScope visual manual-test panel in the browser (best for non-technical testers).',
+  'Open the TraceScope local visual workbench in the browser. Call ONLY when the user explicitly asks to open the visual panel / workbench / UI. Do not call during connector setup, connection tests, or ordinary impact/design/crash analysis.',
   {},
   async () => {
     const { url } = await openPanel()
@@ -103,7 +103,7 @@ export function createTracescopeMcpServer(): McpServer {
       void execFileAsync('xdg-open', [url]).catch(() => undefined)
     }
     return textResult(
-      `TraceScope 可视化面板已启动：${url}\n可在页面里选仓库与版本并勾选验证结果，无需敲命令。`,
+      `TraceScope 可视化面板已启动：${url}\n仅在你明确要求打开面板时使用。可在页面里选仓库与版本并勾选验证结果。`,
     )
   },
 )

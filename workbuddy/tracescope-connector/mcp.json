@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "tracescope": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@rebornace/tracescope-mcp@0.3.8"],
+      "runtime": {
+        "type": "node",
+        "version": ">=20.0.0"
+      },
+      "npmRegistry": "https://registry.npmmirror.com"
+    }
+  }
+}

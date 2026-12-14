@@ -1,0 +1,144 @@
+{
+  "name": "tracescope-qa-expert-team",
+  "version": "0.1.1",
+  "description": "TraceScope QA expert team: lead routes impact analysis, design diff, and crash reproduction via TraceScope MCP.",
+  "author": {
+    "name": "rebornace",
+    "email": "rebornace@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/rebornace/dsh-tracescope",
+  "license": "MIT",
+  "keywords": [
+    "tracescope",
+    "qa",
+    "impact-analysis",
+    "design-diff",
+    "crash"
+  ],
+  "expertType": "team",
+  "agentName": "tracescope-qa-lead",
+  "teamInfo": {
+    "leadAgent": "tracescope-qa-lead",
+    "memberAgents": [
+      "tracescope-impact-expert",
+      "tracescope-design-expert",
+      "tracescope-crash-expert"
+    ]
+  },
+  "agents": [
+    "./agents/tracescope-qa-lead.md",
+    "./agents/tracescope-impact-expert.md",
+    "./agents/tracescope-design-expert.md",
+    "./agents/tracescope-crash-expert.md"
+  ],
+  "skills": [
+    "./skills/tracescope-route",
+    "./skills/tracescope-impact",
+    "./skills/tracescope-design",
+    "./skills/tracescope-crash"
+  ],
+  "dependencies": {
+    "connectors": ["tracescope"]
+  },
+  "displayName": {
+    "en": "TraceScope QA Team",
+    "zh": "TraceScope 测试质量团"
+  },
+  "profession": {
+    "en": "QA Expert Team",
+    "zh": "测试质量专家团"
+  },
+  "displayDescription": {
+    "en": "One summon: the lead routes to impact, design-diff, or crash specialists powered by TraceScope MCP for checklists, static UI diffs, and reproduction steps.",
+    "zh": "用户只需召唤本专家团；主理人自动识别任务并分派成员，基于 TraceScope 产出验证清单、设计差异报告或崩溃复现步骤。"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "10-ProjectQuality",
+  "defaultInitPrompt": {
+    "zh": "这次发版要测哪些功能？请给出可勾选的验证清单。",
+    "en": "What should we test for this release? Give me a checklist."
+  },
+  "plugin": "tracescope-qa-expert-team",
+  "tags": [
+    {
+      "en": "Impact Analysis",
+      "zh": "影响分析"
+    },
+    {
+      "en": "Design Diff",
+      "zh": "设计差异"
+    },
+    {
+      "en": "Crash Reproduce",
+      "zh": "崩溃复现"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "What should we test for this release? Give me a checklist.",
+      "zh": "这次发版要测哪些功能？请给出可勾选的验证清单。"
+    },
+    {
+      "en": "Compare this Figma/Lanhu page with the code and list differences.",
+      "zh": "对比这个 Figma/蓝湖页面与代码实现，列出设计差异。"
+    },
+    {
+      "en": "Help me write reproduction steps for this crash (prefer reproduce over deep fix).",
+      "zh": "帮我输出这条崩溃的复现方式（优先复现，不要上来就深挖修复）。"
+    }
+  ],
+  "members": [
+    {
+      "id": "tracescope-qa-lead",
+      "role": "lead",
+      "profession": {
+        "en": "QA Dispatch Lead",
+        "zh": "测试调度主理人"
+      },
+      "avatar": "avatars/tracescope-qa-lead.png",
+      "name": {
+        "en": "Cheng Dispatch",
+        "zh": "程调度"
+      }
+    },
+    {
+      "id": "tracescope-impact-expert",
+      "role": "member",
+      "profession": {
+        "en": "Impact Analyst",
+        "zh": "功能影响分析专家"
+      },
+      "avatar": "avatars/tracescope-impact-expert.png",
+      "name": {
+        "en": "Yan Checklist",
+        "zh": "验清单"
+      }
+    },
+    {
+      "id": "tracescope-design-expert",
+      "role": "member",
+      "profession": {
+        "en": "Design Diff Analyst",
+        "zh": "设计差异分析专家"
+      },
+      "avatar": "avatars/tracescope-design-expert.png",
+      "name": {
+        "en": "Dui Draft",
+        "zh": "对稿人"
+      }
+    },
+    {
+      "id": "tracescope-crash-expert",
+      "role": "member",
+      "profession": {
+        "en": "Crash Reproduction Specialist",
+        "zh": "崩溃复现专家"
+      },
+      "avatar": "avatars/tracescope-crash-expert.png",
+      "name": {
+        "en": "Fu Reproduce",
+        "zh": "复现侠"
+      }
+    }
+  ]
+}

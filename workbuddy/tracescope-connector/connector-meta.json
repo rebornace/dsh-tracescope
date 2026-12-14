@@ -1,0 +1,22 @@
+{
+  "name": "TraceScope",
+  "name_zh": "TraceScope",
+  "name_en": "TraceScope",
+  "description": "Git impact checklists, Figma/Lanhu static design diff, and crash reproduction via local MCP.",
+  "description_zh": "本机 Git 影响分析与手测清单、Figma/蓝湖静态设计差异、本机采集/友盟/Crashlytics 崩溃复现。",
+  "description_en": "Local git impact checklists, static Figma/Lanhu design diff, and crash reproduction (local/Umeng/Crashlytics).",
+  "source": "tracescope",
+  "type": "mcp",
+  "version": "0.1.1",
+  "minWorkbuddyVersion": "5.0.0",
+  "examples_zh": [
+    "对比这两个 commit，给出可勾选的验证清单",
+    "把这个 Figma 页面和代码做静态设计差异对比",
+    "根据这条崩溃输出复现方式，先不要改代码"
+  ],
+  "examples_en": [
+    "Compare these two commits and give a hand-test checklist",
+    "Statically diff this Figma page against the code",
+    "Write reproduction steps for this crash; do not patch yet"
+  ]
+}

@@ -12,7 +12,10 @@
     "dev:unlink": "node scripts/dev-desktop.mjs unlink",
     "test": "pnpm --filter @rebornace/tracescope-core test",
     "typecheck": "pnpm -r run typecheck",
-    "publish:npm": "powershell -ExecutionPolicy Bypass -File ./scripts/publish-npm.ps1"
+    "publish:npm": "powershell -ExecutionPolicy Bypass -File ./scripts/publish-npm.ps1",
+    "pack:workbuddy": "node scripts/pack-workbuddy-expert-team.mjs",
+    "pack:workbuddy:http": "node scripts/pack-workbuddy-expert-team.mjs --mcp=http",
+    "pack:workbuddy:connector": "node scripts/pack-workbuddy-connector.mjs"
   },
   "engines": {
     "node": ">=20"
