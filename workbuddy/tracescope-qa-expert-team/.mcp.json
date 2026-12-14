@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "tracescope": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@rebornace/tracescope-mcp@0.3.8"],
+      "runtime": {
+        "type": "node",
+        "version": ">=20.0.0"
+      },
+      "npmRegistry": "https://registry.npmmirror.com",
+      "x-workbuddy": {
+        "displayName": {
+          "zh": "TraceScope",
+          "en": "TraceScope"
+        },
+        "description": {
+          "zh": "备用声明：正式依赖请使用已上架连接器 source=tracescope。本机 Git 影响分析、设计差异、崩溃复现。",
+          "en": "Fallback only. Prefer the published connector source=tracescope. Impact, design-diff, crash tools."
+        },
+        "icon": "./avatars/team.png",
+        "auth": {
+          "type": "none"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "tracescope": {
+      "type": "http",
+      "url": "http://127.0.0.1:3847/mcp",
+      "x-workbuddy": {
+        "displayName": {
+          "zh": "TraceScope (本机 HTTP)",
+          "en": "TraceScope (local HTTP)"
+        },
+        "description": {
+          "zh": "连接前请先在本机启动：npx -y @rebornace/tracescope-mcp@0.3.8 的 HTTP 入口（默认 http://127.0.0.1:3847/mcp）。提供影响分析、设计差异与崩溃复现工具。",
+          "en": "Start the TraceScope MCP HTTP server locally first (default http://127.0.0.1:3847/mcp), then connect. Impact, design-diff, and crash tools."
+        },
+        "icon": "./avatars/team.png",
+        "auth": {
+          "type": "none"
+        }
+      }
+    }
+  }
+}

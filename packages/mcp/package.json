@@ -1,6 +1,6 @@
 {
   "name": "@rebornace/tracescope-mcp",
-  "version": "0.3.7",
+  "version": "0.3.8",
   "description": "TraceScope MCP server — impact analysis + design diff tools for any MCP client",
   "license": "MIT",
   "type": "module",

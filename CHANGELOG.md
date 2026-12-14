@@ -7,6 +7,11 @@ User-facing milestones only. Install the npm `latest` tag. The plugin market ver
 
 ## 未发布 / Unreleased
 
+## 0.3.8 — 2026-12-14
+
+- **MCP `tracescope_open_panel`**：工具描述改为「仅当用户明确要求打开可视化面板时才调用」；去掉 “best for non-technical testers” 等引导措辞，避免连接器测试连接时自动打开 `127.0.0.1:3927`。
+- **MCP `tracescope_open_panel`**: Description now says call only when the user explicitly asks to open the visual panel; removed “best for non-technical testers” so connector connection tests do not auto-open `127.0.0.1:3927`.
+
 ## 0.3.7 — 2026-11-12
 
 - **本机崩溃采集产物**：写入 `buildId`、`clockSource`、设备元数据（序列号/UDID、机型、系统版本等），便于对照已部署二进制；缺陷报告同步带出 Build ID / 包名。
